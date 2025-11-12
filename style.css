@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    transition: 0.3s;
+}
+
+body.dark {
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+}
+
+.container {
+    padding: 20px;
+}
+
+.calculator {
+    background: #fff;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    width: 320px;
+    transition: 0.3s;
+}
+
+body.dark .calculator {
+    background: #1e1e2a;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.display input {
+    width: 100%;
+    height: 70px;
+    font-size: 2rem;
+    text-align: right;
+    padding: 0 15px;
+    border: none;
+    background: #f0f0f0;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+body.dark .display input {
+    background: #2a2a3a;
+    color: #fff;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.btn {
+    padding: 18px;
+    font-size: 1.2rem;
+    font-weight: 500;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+    background: #e0e0e0;
+    color: #333;
+}
+
+body.dark .btn {
+    background: #3a3a4a;
+    color: #fff;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.num { background: #f8f8f8; }
+body.dark .num { background: #444; }
+
+.op { 
+    background: #ff9500; 
+    color: white; 
+    font-weight: 600;
+}
+body.dark .op { background: #ff6b00; }
+
+.equal {
+    background: #34c759;
+    color: white;
+    grid-row: span 2;
+}
+body.dark .equal { background: #32d74b; }
+
+.clear { background: #ff3b30; color: white; }
+body.dark .clear { background: #ff453a; }
+
+.back { background: #a0a0a0; color: white; }
+body.dark .back { background: #707070; }
+
+.zero { grid-column: span 2; }
+
+.theme-toggle {
+    text-align: center;
+    margin-top: 20px;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.theme-toggle input {
+    margin-right: 8px;
+}
+
+/* Mobile */
+@media (max-width: 400px) {
+    .calculator { width: 100%; margin: 10px; }
+    .btn { padding: 15px; font-size: 1.1rem; }
+}
